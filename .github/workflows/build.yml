@@ -52,6 +52,7 @@ jobs:
       with:
         name: libtatsu-latest_${{env.target_triplet}}
         path: libtatsu.tar
+        retention-days: 3
   build-macOS:
     runs-on: macOS-latest
     steps:
@@ -130,6 +131,7 @@ jobs:
       with:
         name: libtatsu-latest_macOS
         path: libtatsu.tar
+        retention-days: 3
   build-windows:
     runs-on: windows-latest
     defaults:
@@ -206,3 +208,4 @@ jobs:
       with:
         name: libtatsu-latest_${{ matrix.arch }}-${{ env.dest }}
         path: libtatsu.tar
+        retention-days: 3
